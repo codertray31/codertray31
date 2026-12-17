@@ -12,13 +12,13 @@ My interests span software architecture, database systems, automation, and intel
 
 🛠️ Technical Skills
 
-Languages:** Python, SQL
+Languages: Python, SQL
 
 Frameworks & Technologies:** Django, Flask, Object-Oriented Programming (OOP), REST APIs
 
-Developer Tools:** Git, GitHub, VS Code
+Developer Tools: Git, GitHub, VS Code
 
-Core Competencies:** Software Development, Problem-Solving, Data Structures & Algorithms, Database Systems
+Core Competencies: Software Development, Problem-Solving, Data Structures & Algorithms, Database Systems
 
 ---
 🚀 Featured Projects
@@ -36,16 +36,8 @@ Co-developed an AI-based prototype for detecting irregularities in financial tra
 - Supervised machine learning and rule-based detection
 - Model evaluation using precision, recall, F1-score, and false positive rate
 - Data processing and system evaluation
-
-PyLog | Intelligent Route-Finding Application
-Collaborated on a web application integrating Python, Flask, and Prolog for intelligent route planning.
-
-- Dijkstra's, A*, BFS, and DFS algorithms
-- External routing service integration
-- Algorithmic problem-solving
-
+  
 ---
-
 ⚙️ Current Focus
 
 - Backend application development with Django
@@ -61,7 +53,8 @@ Backend Engineering • Artificial Intelligence • Software Architecture • Au
 
 ---
 
-### 📫 Connect
+📫 Connect
 
-**GitHub:** [codertray31](https://github.com/codertray31)
+GitHub:[codertray31](https://github.com/codertray31)
+Email: dontrayblackwood31@gmail.com 
 
