@@ -2,7 +2,7 @@
                                             
 Computer Science Graduate | Software Developer | Backend Engineering & AI
 
-Computer Science graduate from the **University of Technology, Jamaica, with Upper Second-Class Honours.
+Computer Science graduate from the University of Technology, Jamaica, with Upper Second-Class Honours.
 
 Passionate about software engineering, backend development, and artificial intelligence, with a focus on building reliable, maintainable, and practical software solutions.
 
@@ -12,9 +12,9 @@ My interests span software architecture, database systems, automation, and intel
 
 🛠️ Technical Skills
 
-Languages: Python, SQL
+Languages: Python, SQL, Javascript, HTML, CSS, C
 
-Frameworks & Technologies:** Django, Flask, Object-Oriented Programming (OOP), REST APIs
+Frameworks & Technologies: Django, Object-Oriented Programming (OOP), REST APIs
 
 Developer Tools: Git, GitHub, VS Code
 
